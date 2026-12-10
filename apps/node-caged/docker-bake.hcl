@@ -6,7 +6,7 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate: datasource=github-tags depName=nodejs/node versioning=node
-  default = "26.14.0"
+  default = "26.15.0"
 }
 
 variable "SOURCE" {
