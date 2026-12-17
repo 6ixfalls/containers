@@ -6,7 +6,7 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate: datasource=docker depName=registry.k8s.io/kubectl
-  default = "v1.37.4"
+  default = "v1.38.0"
 }
 
 variable "SOURCE" {
