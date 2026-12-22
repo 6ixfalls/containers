@@ -6,7 +6,7 @@ variable "APP" {
 
 variable "VERSION" {
   // renovate: datasource=repology depName=alpine_3_23/spamassassin versioning=loose
-  default = "4.0.2-r0"
+  default = "4.0.3-r0"
 }
 
 variable "SUPERCRONIC_VERSION" {
